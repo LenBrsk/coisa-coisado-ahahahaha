@@ -1,2 +1,4 @@
 # coisa-coisado-ahahahaha
-um do tres fella guys
+Criando coisas pastas não sei no GitHub
+Alexa, ligar aura
+Alexa, desligar aura
